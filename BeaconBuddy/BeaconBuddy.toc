@@ -5,7 +5,7 @@
 ## Author: Zanzo (aka Ronowar-Dreamscythe)
 ## Version: 2.0.0
 ## Category: Dungeon
-## X-Curse-Project-ID: 
+## X-Curse-Project-ID: 1562499
 
 ## SavedVariables: BeaconBuddyDB, BM_BeaconDB
 
