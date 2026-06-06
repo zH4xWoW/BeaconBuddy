@@ -4,7 +4,6 @@
 -------------------------------------------------------------------------------
 
 BeaconBuddyUI = BeaconBuddyUI or {}
-BM_BeaconUI = BeaconBuddyUI -- Legacy alias for older macros/tests.
 local UI    = BeaconBuddyUI
 local addon = BeaconBuddy
 
@@ -298,7 +297,7 @@ local function BuildMainFrame()
     local icon = f:CreateTexture(nil, "ARTWORK")
     icon:SetSize(18, 18)
     icon:SetPoint("TOPLEFT", f, "TOPLEFT", PADDING, -6)
-    icon:SetTexture("Interface\\Icons\\INV_Misc_EngGizmos_20")
+    icon:SetTexture("Interface\\Icons\\inv_misc_token_argentdawn2")
     icon:SetTexCoord(0.08, 0.92, 0.08, 0.92)
 
     local title = f:CreateFontString(nil, "OVERLAY", "GameFontNormal")
@@ -635,7 +634,7 @@ local function ToggleSettings()
     local titleIcon = settingsFrame:CreateTexture(nil, "ARTWORK")
     titleIcon:SetSize(18, 18)
     titleIcon:SetPoint("TOPLEFT", settingsFrame, "TOPLEFT", LEFT_PAD, -6)
-    titleIcon:SetTexture("Interface\\Icons\\INV_Misc_EngGizmos_20")
+    titleIcon:SetTexture("Interface\\Icons\\inv_misc_token_argentdawn2")
     titleIcon:SetTexCoord(0.08, 0.92, 0.08, 0.92)
 
     local title = settingsFrame:CreateFontString(nil, "OVERLAY", "GameFontNormal")

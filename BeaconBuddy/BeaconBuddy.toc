@@ -1,9 +1,9 @@
 ## Interface: 20505
 ## IconTexture: Interface/Addons/BeaconBuddy/art/beaconbuddy
 ## Title: |cff00aeffBeacon|r|cFFDDDDDDBuddy|r
-## Notes: Assigns and announces Chrono Beacon usage for The Black Morass (waves 13-17)|n|n|cffbbbbbbBy Zanzo (Ronowar-Dreamscythe)|r
+## Notes: Assigns and announces Chrono Beacon usage for Black Morass (waves 13-17)|n|n|cffbbbbbbBy Zanzo (Ronowar-Dreamscythe)|r
 ## Author: Zanzo (aka Ronowar-Dreamscythe)
-## Version: 2.0.0
+## Version: 2.0.2
 ## Category: Dungeon
 ## X-Curse-Project-ID: 1562499
 

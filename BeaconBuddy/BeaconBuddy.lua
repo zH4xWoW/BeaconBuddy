@@ -5,7 +5,6 @@
 -------------------------------------------------------------------------------
 
 BeaconBuddy = BeaconBuddy or {}
-BM_Beacon = BeaconBuddy -- Legacy alias for older macros/tests.
 local addon = BeaconBuddy
 
 -- Widget ID for Black Morass wave counter in TBC Classic
@@ -43,7 +42,7 @@ local temporusHandled = false  -- debounce: prevents duplicate Temporus death pr
 
 -- Addon communication prefix for multi-client sync (max 16 chars)
 local ADDON_MSG_PREFIX = "BeaconBuddy"
-local ADDON_VERSION    = "2.0.0"    -- single source of truth for version checks
+local ADDON_VERSION    = "2.0.2"    -- single source of truth for version checks
 local lastHelloTime    = 0          -- debounce: max 1 HELLO per 3 seconds to prevent echo loops
 local newerVersionNotified = false  -- once-per-session guard for update notification
 
